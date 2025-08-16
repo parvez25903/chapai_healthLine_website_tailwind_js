@@ -1,21 +1,22 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HealthPoint Medical Center - Advanced Healthcare</title>
     <meta name="description" content="Premium healthcare services with cutting-edge technology and compassionate care">
-    
+
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    
+
     <!-- DaisyUI -->
     <link href="https://cdn.jsdelivr.net/npm/daisyui@4.4.19/dist/full.min.css" rel="stylesheet" type="text/css" />
-    
+
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-   <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="style.css">
     <script>
         tailwind.config = {
             theme: {
@@ -35,6 +36,7 @@
         }
     </script>
 </head>
+
 <body class="bg-gray-50 font-sans antialiased">
     <!-- Header -->
     <header class="sticky top-0 z-50 bg-white shadow-md">
@@ -52,8 +54,10 @@
                     <li><a href="#home" class="text-gray-700 hover:text-primary transition-colors">Home</a></li>
                     <li><a href="#services" class="text-gray-700 hover:text-primary transition-colors">Services</a></li>
                     <li><a href="#doctors" class="text-gray-700 hover:text-primary transition-colors">Doctors</a></li>
-                    <li><a href="#about" class="text-gray-700 hover:text-primary transition-colors">About</a></li>
-                    <li><a href="#appointment" class="text-gray-700 hover:text-primary transition-colors">Appointment</a></li>
+
+                    <li><a href="#appointment"
+                            class="text-gray-700 hover:text-primary transition-colors">Appointment</a></li>
+                    <li><a href="#contact" class="text-gray-700 hover:text-primary transition-colors">Contact</a></li>
                 </ul>
             </div>
             <div class="flex-none gap-2">
@@ -62,15 +66,17 @@
                 </a>
                 <div class="dropdown dropdown-end lg:hidden">
                     <div tabindex="0" role="button" class="btn btn-ghost">
-                       <img src="logo.png" alt="Logo" class="h-5 w-5" />
+                        <img src="logo.png" alt="Logo" class="h-5 w-5" />
 
                     </div>
-                    <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52">
+                    <ul tabindex="0"
+                        class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52">
                         <li><a href="#home">Home</a></li>
                         <li><a href="#services">Services</a></li>
                         <li><a href="#doctors">Doctors</a></li>
-                        <li><a href="#about">About</a></li>
+
                         <li><a href="#appointment">Appointment</a></li>
+                        <li><a href="#about">About</a></li>
                     </ul>
                 </div>
             </div>
@@ -80,26 +86,29 @@
     <!-- Hero Section -->
     <section id="home" class="relative overflow-hidden">
         <div class="absolute inset-0 z-0">
-            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d0f5aa6d-c7ad-401c-b9b6-44d4788e5783.png" alt="Modern hospital facade with glass walls, green spaces, and medical staff walking through main entrance during golden hour" 
-                 class="w-full h-full object-cover brightness-50">
+            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d0f5aa6d-c7ad-401c-b9b6-44d4788e5783.png"
+                alt="Modern hospital facade with glass walls, green spaces, and medical staff walking through main entrance during golden hour"
+                class="w-full h-full object-cover brightness-50">
         </div>
         <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 md:py-40 text-center">
             <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 animate-fade-in-up">
                 Your Health Is Our <span class="text-accent">Priority</span>
             </h1>
             <p class="text-xl md:text-2xl text-gray-200 max-w-3xl mx-auto mb-10 animate-fade-in-up delay-100">
-                Providing compassionate, personalized healthcare with state-of-the-art technology and expert medical professionals.
+                Providing compassionate, personalized healthcare with state-of-the-art technology and expert medical
+                professionals.
             </p>
             <div class="flex flex-col sm:flex-row justify-center gap-4 animate-fade-in-up delay-200">
                 <a href="#appointment" class="btn btn-primary btn-lg rounded-full px-8">
                     <i class="fas fa-calendar-check mr-2"></i> Book Appointment
                 </a>
-                <a href="#services" class="btn btn-outline btn-lg rounded-full px-8 text-white border-white hover:bg-white hover:text-primary">
+                <a href="#services"
+                    class="btn btn-outline btn-lg rounded-full px-8 text-white border-white hover:bg-white hover:text-primary">
                     <i class="fas fa-stethoscope mr-2"></i> Our Services
                 </a>
             </div>
         </div>
-        
+
         <!-- Stats Cards -->
         <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mb-16">
             <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
@@ -135,12 +144,14 @@
     <section id="services" class="py-24 bg-gray-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Medical <span class="text-primary">Services</span></h2>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Medical <span
+                        class="text-primary">Services</span></h2>
                 <p class="text-lg text-gray-600 max-w-2xl mx-auto">
-                    Comprehensive healthcare services tailored to meet your individual needs with the highest standards of medical care.
+                    Comprehensive healthcare services tailored to meet your individual needs with the highest standards
+                    of medical care.
                 </p>
             </div>
-            
+
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <!-- Service Card 1 -->
                 <div class="card bg-white shadow-lg hover:shadow-xl transition-shadow duration-300">
@@ -161,11 +172,12 @@
                         </div>
                     </div>
                 </div>
-                
+
                 <!-- Service Card 2 -->
                 <div class="card bg-white shadow-lg hover:shadow-xl transition-shadow duration-300">
                     <figure class="px-10 pt-10">
-                        <div class="w-20 h-20 rounded-full bg-secondary/10 flex items-center justify-center text-secondary">
+                        <div
+                            class="w-20 h-20 rounded-full bg-secondary/10 flex items-center justify-center text-secondary">
                             <i class="fas fa-brain text-3xl"></i>
                         </div>
                     </figure>
@@ -181,7 +193,7 @@
                         </div>
                     </div>
                 </div>
-                
+
                 <!-- Service Card 3 -->
                 <div class="card bg-white shadow-lg hover:shadow-xl transition-shadow duration-300">
                     <figure class="px-10 pt-10">
@@ -201,7 +213,7 @@
                         </div>
                     </div>
                 </div>
-                
+
                 <!-- Service Card 4 -->
                 <div class="card bg-white shadow-lg hover:shadow-xl transition-shadow duration-300">
                     <figure class="px-10 pt-10">
@@ -221,11 +233,12 @@
                         </div>
                     </div>
                 </div>
-                
+
                 <!-- Service Card 5 -->
                 <div class="card bg-white shadow-lg hover:shadow-xl transition-shadow duration-300">
                     <figure class="px-10 pt-10">
-                        <div class="w-20 h-20 rounded-full bg-secondary/10 flex items-center justify-center text-secondary">
+                        <div
+                            class="w-20 h-20 rounded-full bg-secondary/10 flex items-center justify-center text-secondary">
                             <i class="fas fa-ambulance text-3xl"></i>
                         </div>
                     </figure>
@@ -241,7 +254,7 @@
                         </div>
                     </div>
                 </div>
-                
+
                 <!-- Service Card 6 -->
                 <div class="card bg-white shadow-lg hover:shadow-xl transition-shadow duration-300">
                     <figure class="px-10 pt-10">
@@ -269,18 +282,21 @@
     <section id="doctors" class="py-24 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Meet Our <span class="text-primary">Expert Doctors</span></h2>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Meet Our <span class="text-primary">Expert
+                        Doctors</span></h2>
                 <p class="text-lg text-gray-600 max-w-2xl mx-auto">
-                    Board-certified physicians dedicated to providing exceptional medical care with compassion and expertise.
+                    Board-certified physicians dedicated to providing exceptional medical care with compassion and
+                    expertise.
                 </p>
             </div>
-            
+
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
                 <!-- Doctor 1 -->
                 <div class="card bg-base-100 shadow-xl">
                     <figure class="px-5 pt-5">
-                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/78c1758a-7ddb-45e4-ada0-113d048069f1.png" alt="Professional headshot of Dr. Sarah Johnson, an experienced female cardiologist with short brown hair, wearing a white coat and stethoscope, smiling warmly in a modern clinic setting" 
-                             class="rounded-xl h-64 w-full object-cover">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/78c1758a-7ddb-45e4-ada0-113d048069f1.png"
+                            alt="Professional headshot of Dr. Sarah Johnson, an experienced female cardiologist with short brown hair, wearing a white coat and stethoscope, smiling warmly in a modern clinic setting"
+                            class="rounded-xl h-64 w-full object-cover">
                     </figure>
                     <div class="card-body items-center text-center">
                         <h3 class="card-title text-gray-800">Dr. Sarah Johnson</h3>
@@ -298,12 +314,13 @@
                         </div>
                     </div>
                 </div>
-                
+
                 <!-- Doctor 2 -->
                 <div class="card bg-base-100 shadow-xl">
                     <figure class="px-5 pt-5">
-                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c411b4f5-e3f7-4240-9c67-87eac00ddddb.png" alt="Professional headshot of Dr. Michael Chen, an Asian male neurologist in his 40s with glasses wearing a white coat, standing confidently with arms crossed in hospital corridor" 
-                             class="rounded-xl h-64 w-full object-cover">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c411b4f5-e3f7-4240-9c67-87eac00ddddb.png"
+                            alt="Professional headshot of Dr. Michael Chen, an Asian male neurologist in his 40s with glasses wearing a white coat, standing confidently with arms crossed in hospital corridor"
+                            class="rounded-xl h-64 w-full object-cover">
                     </figure>
                     <div class="card-body items-center text-center">
                         <h3 class="card-title text-gray-800">Dr. Michael Chen</h3>
@@ -321,12 +338,13 @@
                         </div>
                     </div>
                 </div>
-                
+
                 <!-- Doctor 3 -->
                 <div class="card bg-base-100 shadow-xl">
                     <figure class="px-5 pt-5">
-                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5a9a40fe-ae93-43e6-900f-2c634039be27.png" alt="Professional portrait of Dr. Emily Rodriguez, a Hispanic female pediatrician with wavy dark hair, wearing colorful scrubs with cartoon characters, holding a teddy bear in a children's clinic" 
-                             class="rounded-xl h-64 w-full object-cover">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5a9a40fe-ae93-43e6-900f-2c634039be27.png"
+                            alt="Professional portrait of Dr. Emily Rodriguez, a Hispanic female pediatrician with wavy dark hair, wearing colorful scrubs with cartoon characters, holding a teddy bear in a children's clinic"
+                            class="rounded-xl h-64 w-full object-cover">
                     </figure>
                     <div class="card-body items-center text-center">
                         <h3 class="card-title text-gray-800">Dr. Emily Rodriguez</h3>
@@ -344,12 +362,13 @@
                         </div>
                     </div>
                 </div>
-                
+
                 <!-- Doctor 4 -->
                 <div class="card bg-base-100 shadow-xl">
                     <figure class="px-5 pt-5">
-                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/6ab8934c-8384-4072-9f15-683c1afbdd25.png" alt="Professional image of Dr. James Wilson, a senior male orthopedic surgeon with gray hair, wearing scrubs and pointing to an X-ray in a modern examination room" 
-                             class="rounded-xl h-64 w-full object-cover">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/6ab8934c-8384-4072-9f15-683c1afbdd25.png"
+                            alt="Professional image of Dr. James Wilson, a senior male orthopedic surgeon with gray hair, wearing scrubs and pointing to an X-ray in a modern examination room"
+                            class="rounded-xl h-64 w-full object-cover">
                     </figure>
                     <div class="card-body items-center text-center">
                         <h3 class="card-title text-gray-800">Dr. James Wilson</h3>
@@ -368,7 +387,7 @@
                     </div>
                 </div>
             </div>
-            
+
             <div class="text-center mt-12">
                 <a href="#appointment" class="btn btn-primary btn-wide">
                     <i class="fas fa-calendar-plus mr-2"></i> Book Appointment Now
@@ -386,9 +405,10 @@
                         Book Your <span class="text-primary">Appointment</span>
                     </h2>
                     <p class="text-lg text-gray-600 mb-8">
-                        Schedule your visit with our expert medical professionals. We're here to provide you with the best healthcare experience.
+                        Schedule your visit with our expert medical professionals. We're here to provide you with the
+                        best healthcare experience.
                     </p>
-                    
+
                     <div class="space-y-6">
                         <div class="flex items-start gap-4">
                             <div class="text-primary">
@@ -396,30 +416,33 @@
                             </div>
                             <div>
                                 <h4 class="font-bold text-gray-800">Easy Online Booking</h4>
-                                <p class="text-gray-600">Book your appointment anytime, anywhere with our simple online system</p>
+                                <p class="text-gray-600">Book your appointment anytime, anywhere with our simple online
+                                    system</p>
                             </div>
                         </div>
-                        
+
                         <div class="flex items-start gap-4">
                             <div class="text-primary">
                                 <i class="fas fa-check-circle text-xl"></i>
                             </div>
                             <div>
                                 <h4 class="font-bold text-gray-800">Flexible Scheduling</h4>
-                                <p class="text-gray-600">Choose from morning, afternoon, or evening appointments to fit your schedule</p>
+                                <p class="text-gray-600">Choose from morning, afternoon, or evening appointments to fit
+                                    your schedule</p>
                             </div>
                         </div>
-                        
+
                         <div class="flex items-start gap-4">
                             <div class="text-primary">
                                 <i class="fas fa-check-circle text-xl"></i>
                             </div>
                             <div>
                                 <h4 class="font-bold text-gray-800">Instant Confirmation</h4>
-                                <p class="text-gray-600">Receive confirmation via SMS and email immediately after booking</p>
+                                <p class="text-gray-600">Receive confirmation via SMS and email immediately after
+                                    booking</p>
                             </div>
                         </div>
-                        
+
                         <div class="flex items-start gap-4">
                             <div class="text-primary">
                                 <i class="fas fa-check-circle text-xl"></i>
@@ -431,7 +454,7 @@
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="lg:w-1/2 animate-fade-in-up delay-100">
                     <div class="card bg-white shadow-xl">
                         <div class="card-body">
@@ -441,34 +464,34 @@
                                     <label class="label" for="fullName">
                                         <span class="label-text text-gray-700">Full Name*</span>
                                     </label>
-                                    <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" 
-                                           class="input input-bordered w-full focus:ring-2 focus:ring-primary">
+                                    <input type="text" id="fullName" name="fullName" placeholder="Enter your full name"
+                                        class="input input-bordered w-full focus:ring-2 focus:ring-primary">
                                 </div>
-                                
+
                                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                                     <div class="form-control">
                                         <label class="label" for="email">
                                             <span class="label-text text-gray-700">Email*</span>
                                         </label>
-                                        <input type="email" id="email" name="email" placeholder="Enter your email" 
-                                               class="input input-bordered w-full focus:ring-2 focus:ring-primary">
+                                        <input type="email" id="email" name="email" placeholder="Enter your email"
+                                            class="input input-bordered w-full focus:ring-2 focus:ring-primary">
                                     </div>
-                                    
+
                                     <div class="form-control">
                                         <label class="label" for="phone">
                                             <span class="label-text text-gray-700">Phone*</span>
                                         </label>
-                                        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" 
-                                               class="input input-bordered w-full focus:ring-2 focus:ring-primary">
+                                        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number"
+                                            class="input input-bordered w-full focus:ring-2 focus:ring-primary">
                                     </div>
                                 </div>
-                                
+
                                 <div class="form-control">
                                     <label class="label" for="department">
                                         <span class="label-text text-gray-700">Department*</span>
                                     </label>
-                                    <select id="department" name="department" 
-                                            class="select select-bordered w-full focus:ring-2 focus:ring-primary">
+                                    <select id="department" name="department"
+                                        class="select select-bordered w-full focus:ring-2 focus:ring-primary">
                                         <option disabled selected>Select department</option>
                                         <option>Cardiology</option>
                                         <option>Neurology</option>
@@ -478,13 +501,13 @@
                                         <option>Dermatology</option>
                                     </select>
                                 </div>
-                                
+
                                 <div class="form-control">
                                     <label class="label" for="doctor">
                                         <span class="label-text text-gray-700">Preferred Doctor (Optional)</span>
                                     </label>
-                                    <select id="doctor" name="doctor" 
-                                            class="select select-bordered w-full focus:ring-2 focus:ring-primary">
+                                    <select id="doctor" name="doctor"
+                                        class="select select-bordered w-full focus:ring-2 focus:ring-primary">
                                         <option disabled selected>Any available doctor</option>
                                         <option>Dr. Sarah Johnson</option>
                                         <option>Dr. Michael Chen</option>
@@ -492,22 +515,22 @@
                                         <option>Dr. James Wilson</option>
                                     </select>
                                 </div>
-                                
+
                                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                                     <div class="form-control">
                                         <label class="label" for="date">
                                             <span class="label-text text-gray-700">Preferred Date*</span>
                                         </label>
-                                        <input type="date" id="date" name="date" min="" 
-                                               class="input input-bordered w-full focus:ring-2 focus:ring-primary">
+                                        <input type="date" id="date" name="date" min=""
+                                            class="input input-bordered w-full focus:ring-2 focus:ring-primary">
                                     </div>
-                                    
+
                                     <div class="form-control">
                                         <label class="label" for="time">
                                             <span class="label-text text-gray-700">Preferred Time*</span>
                                         </label>
-                                        <select id="time" name="time" 
-                                                class="select select-bordered w-full focus:ring-2 focus:ring-primary">
+                                        <select id="time" name="time"
+                                            class="select select-bordered w-full focus:ring-2 focus:ring-primary">
                                             <option disabled selected>Select time</option>
                                             <option>9:00 AM - 10:00 AM</option>
                                             <option>10:00 AM - 11:00 AM</option>
@@ -518,16 +541,16 @@
                                         </select>
                                     </div>
                                 </div>
-                                
+
                                 <div class="form-control">
                                     <label class="label" for="message">
                                         <span class="label-text text-gray-700">Additional Information</span>
                                     </label>
-                                    <textarea id="message" name="message" rows="3" 
-                                              placeholder="Please describe your symptoms or reason for visit" 
-                                              class="textarea textarea-bordered w-full focus:ring-2 focus:ring-primary"></textarea>
+                                    <textarea id="message" name="message" rows="3"
+                                        placeholder="Please describe your symptoms or reason for visit"
+                                        class="textarea textarea-bordered w-full focus:ring-2 focus:ring-primary"></textarea>
                                 </div>
-                                
+
                                 <div class="form-control mt-6">
                                     <button type="submit" id="submitBtn" class="btn btn-primary">
                                         <span id="btnText">Request Appointment</span>
@@ -548,23 +571,27 @@
     <section class="py-16 bg-primary text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-12">
-                <h2 class="text-3xl md:text-4xl font-bold mb-4">Patient <span class="text-accent">Testimonials</span></h2>
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Patient <span class="text-accent">Testimonials</span>
+                </h2>
                 <p class="text-lg max-w-2xl mx-auto opacity-90">
                     Hear what our patients have to say about their experience at HealthPoint
                 </p>
             </div>
-            
+
             <div class="carousel w-full">
                 <!-- Testimonial 1 -->
                 <div id="testimonial1" class="carousel-item w-full">
                     <div class="flex flex-col items-center text-center max-w-3xl mx-auto">
                         <div class="avatar mb-6">
                             <div class="w-24 rounded-full ring ring-accent ring-offset-base-100 ring-offset-2">
-                                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9dc15c20-3cf6-49bc-a330-ffeb345386aa.png" alt="Portrait of John Anderson, a middle-aged male patient with short gray hair and glasses, smiling warmly in casual attire" />
+                                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9dc15c20-3cf6-49bc-a330-ffeb345386aa.png"
+                                    alt="Portrait of John Anderson, a middle-aged male patient with short gray hair and glasses, smiling warmly in casual attire" />
                             </div>
                         </div>
                         <p class="text-lg italic mb-6 opacity-90">
-                            "The care I received at HealthPoint was exceptional. Dr. Johnson took the time to explain my condition and treatment options clearly. The staff was attentive and the facilities are world-class."
+                            "The care I received at HealthPoint was exceptional. Dr. Johnson took the time to explain my
+                            condition and treatment options clearly. The staff was attentive and the facilities are
+                            world-class."
                         </p>
                         <div>
                             <h4 class="font-bold text-xl">John Anderson</h4>
@@ -573,7 +600,7 @@
                     </div>
                 </div>
             </div>
-            
+
             <div class="flex justify-center gap-4 mt-8">
                 <a href="#testimonial1" class="btn btn-xs btn-accent">1</a>
                 <a href="#testimonial2" class="btn btn-xs">2</a>
@@ -582,19 +609,215 @@
         </div>
     </section>
 
-   <section id="contact" class="bg-gray-50 py-10">
-        <div class="container mx-auto text-center">
-            <h2 class="text-3xl font-bold">Contact Us</h2>
-            <form class="mt-6">
-                <input type="text" placeholder="Your Name" class="p-2 border rounded w-1/2 mb-4">
-                <input type="email" placeholder="Your Email" class="p-2 border rounded w-1/2 mb-4">
-                <textarea placeholder="Your Message" class="p-2 border rounded w-1/2 mb-4" rows="4"></textarea>
-               <br>
-                <button type="submit" class="bg-blue-600 text-white p-2 rounded w-1/2 mb-4">Send Message</button>
-            </form>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <!-- Section Header -->
+        <div class="text-center mb-16">
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">Contact Our Service Team</h1>
+            <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                We're here to help and answer any questions you might have. We look forward to hearing from you.
+            </p>
         </div>
-    </section>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+            <!-- Contact Methods -->
+            <div class="space-y-8">
+                <!-- Contact Card 1 -->
+                <div
+                    class="contact-card bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center space-x-4">
+                        <div class="contact-icon bg-blue-100 p-4 rounded-full text-blue-600">
+                            <i class="fas fa-envelope text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-800">Email Us</h3>
+                            <p class="text-gray-600">Our team will reply within 24 hours</p>
+                            <a href="mailto:support@services.com"
+                                class="text-blue-600 hover:text-blue-800 mt-2 block">chapaihealthline@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Card 2 -->
+                <div
+                    class="contact-card bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center space-x-4">
+                        <div class="contact-icon bg-green-100 p-4 rounded-full text-green-600">
+                            <i class="fas fa-phone-alt text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-800">Call Us</h3>
+                            <p class="text-gray-600">Suterday to Friday, 9am to 5pm</p>
+                            <a href="tel:+8801601689970" class="text-blue-600 hover:text-blue-800 mt-2 block">+880 160 1689970</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Card 3 -->
+                <div
+                    class="contact-card bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center space-x-4">
+                        <div class="contact-icon bg-purple-100 p-4 rounded-full text-purple-600">
+                            <i class="fas fa-map-marker-alt text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-800">Visit Us</h3>
+                            <p class="text-gray-600">Our headquarters location</p>
+                            <p class="text-gray-800 mt-2">Shonar More, Shantimore Chapai Nawabganj<br>Rajshahi Bangladesh</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Card 4 -->
+                <div
+                    class="contact-card bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center space-x-4">
+                        <div class="contact-icon bg-yellow-100 p-4 rounded-full text-yellow-600">
+                            <i class="fas fa-comments text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-800">Live Chat</h3>
+                            <p class="text-gray-600">Instant help from our team</p>
+                            <button id="liveChatBtn"
+                                class="mt-2 px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors duration-300">Start
+                                Chat</button>
+                            <div id="chatStatus" class="text-sm text-gray-500 mt-2 hidden">Online</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="bg-white rounded-xl shadow-lg p-8">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6">Send Us a Message</h2>
+                <form id="contact" class="space-y-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Full Name</label>
+                        <input type="text" id="name" name="name" required
+                            class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:border-blue-500 focus:ring-1 focus:ring-blue-500">
+                        <p id="nameError" class="text-red-500 text-sm mt-1 hidden">Please enter your name</p>
+                    </div>
+
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email Address</label>
+                        <input type="email" id="email" name="email" required
+                            class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:border-blue-500 focus:ring-1 focus:ring-blue-500">
+                        <p id="emailError" class="text-red-500 text-sm mt-1 hidden">Please enter a valid email</p>
+                    </div>
+
+                    <div>
+                        <label for="subject" class="block text-sm font-medium text-gray-700 mb-1">Subject</label>
+                        <select id="subject" name="subject"
+                            class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:border-blue-500 focus:ring-1 focus:ring-blue-500">
+                            <option value="general">General Inquiry</option>
+                            <option value="support">Technical Support</option>
+                            <option value="billing">Billing Question</option>
+                            <option value="feedback">Feedback</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Your Message</label>
+                        <textarea id="message" name="message" rows="5" required
+                            class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:border-blue-500 focus:ring-1 focus:ring-blue-500"></textarea>
+                        <p id="messageError" class="text-red-500 text-sm mt-1 hidden">Please enter your message</p>
+                    </div>
+
+                    <div class="flex items-center">
+                        <input type="checkbox" id="consent" name="consent" required
+                            class="h-4 w-4 text-blue-600 focus:ring-blue-500 border-gray-300 rounded">
+                        <label for="consent" class="ml-2 block text-sm text-gray-700">
+                            I agree to the processing of my data according to the <a href="#"
+                                class="text-blue-600 hover:underline">privacy policy</a>
+                        </label>
+                    </div>
+
+                    <button type="submit"
+                        class="w-full bg-blue-600 text-white py-3 px-4 rounded-lg font-medium hover:bg-blue-700 transition-colors duration-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2">
+                        Send Message
+                    </button>
+                </form>
+
+                <div id="successMessage" class="success-message mt-6 p-4 bg-green-100 text-green-800 rounded-lg hidden">
+                    <i class="fas fa-check-circle mr-2"></i> Your message has been sent successfully! We'll get back to
+                    you soon.
+                </div>
+
+                <div id="errorMessage" class="error-message mt-6 p-4 bg-red-100 text-red-800 rounded-lg hidden">
+                    <i class="fas fa-exclamation-circle mr-2"></i> There was an error submitting your message. Please
+                    try again later.
+                </div>
+            </div>
+        </div>
+
+        <!-- Team Section -->
+        <div class="mt-20 text-center">
+            <h2 class="text-3xl font-bold text-gray-800 mb-12">Our Dedicated Support Team</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Team Member 1 -->
+                <div
+                    class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+                    <div class="p-6">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/806365c7-792f-41b0-bfdd-e66b8c888eb2.png"
+                            alt="Professional headshot of Sarah Johnson, Customer Support Manager, wearing a navy blue blazer with a white blouse"
+                            class="w-32 h-32 rounded-full mx-auto object-cover mb-4 border-4 border-blue-100">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-1">Sarmin Khatun</h3>
+                        <p class="text-blue-600 mb-3">Customer Support Manager</p>
+                        <p class="text-gray-600 text-sm">With over 8 years of experience helping customers solve
+                            problems efficiently.</p>
+                    </div>
+                </div>
+
+                <!-- Team Member 2 -->
+                <div
+                    class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+                    <div class="p-6">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/06cdd2e9-a78c-47f5-ab84-a8c89ed2b8a6.png"
+                            alt="Professional headshot of Michael Chen, Technical Support Specialist, wearing a red plaid shirt with a friendly smile"
+                            class="w-32 h-32 rounded-full mx-auto object-cover mb-4 border-4 border-blue-100">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-1">Md Dalim</h3>
+                        <p class="text-blue-600 mb-3">Technical Support Specialist</p>
+                        <p class="text-gray-600 text-sm">Expert in troubleshooting complex technical issues with
+                            patience and clarity.</p>
+                    </div>
+                </div>
+
+                <!-- Team Member 3 -->
+                <div
+                    class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+                    <div class="p-6">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2a22133e-269b-4599-919f-0193ed699fda.png"
+                            alt="Professional headshot of Emily Rodriguez, Billing Specialist, wearing a gray formal suit with stylish glasses"
+                            class="w-32 h-32 rounded-full mx-auto object-cover mb-4 border-4 border-blue-100">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-1">Mst. Sarmin</h3>
+                        <p class="text-blue-600 mb-3">Billing Specialist</p>
+                        <p class="text-gray-600 text-sm">Ensures all your billing questions are answered accurately and
+                            promptly.</p>
+                    </div>
+                </div>
+
+                <!-- Team Member 4 -->
+                <div
+                    class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+                    <div class="p-6">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5637add9-19a1-46c3-98bc-744f69010f53.png"
+                            alt="Professional headshot of David Wilson, Customer Success Lead, wearing a light blue shirt with a welcoming expression"
+                            class="w-32 h-32 rounded-full mx-auto object-cover mb-4 border-4 border-blue-100">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-1">Will Jacck</h3>
+                        <p class="text-blue-600 mb-3">Customer Success Lead</p>
+                        <p class="text-gray-600 text-sm">Dedicated to ensuring your complete satisfaction with our
+                            services.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
     <!-- Footer -->
     <footer class="bg-blue-600 text-white text-center p-4">
         <p>&copy; 2023 My Company. All rights reserved.</p>
     </footer>
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>
