@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthPoint Medical Center - Advanced Healthcare</title>
+    <meta name="description" content="Premium healthcare services with cutting-edge technology and compassionate care">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- DaisyUI -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.4.19/dist/full.min.css" rel="stylesheet" type="text/css" />
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+   <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2b6cb0',
+                        secondary: '#38b2ac',
+                        accent: '#ed64a6',
+                        dark: '#1a202c',
+                        light: '#f7fafc'
+                    },
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 font-sans antialiased">
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="navbar max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex-1">
+                <a href="#home" class="btn btn-ghost text-xl text-primary font-bold flex items-center">
+                    <div class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-white mr-2">
+                        <img src="logo.png" alt="" srcset="">
+                    </div>
+                    Chapai HealthLine
+                </a>
+            </div>
+            <div class="flex-none hidden lg:block">
+                <ul class="menu menu-horizontal px-1 space-x-1">
+                    <li><a href="#home" class="text-gray-700 hover:text-primary transition-colors">Home</a></li>
+                    <li><a href="#services" class="text-gray-700 hover:text-primary transition-colors">Services</a></li>
+                    <li><a href="#doctors" class="text-gray-700 hover:text-primary transition-colors">Doctors</a></li>
+                    <li><a href="#about" class="text-gray-700 hover:text-primary transition-colors">About</a></li>
+                    <li><a href="#appointment" class="text-gray-700 hover:text-primary transition-colors">Appointment</a></li>
+                </ul>
+            </div>
+            <div class="flex-none gap-2">
+                <a href="tel:911" class="btn btn-error text-white">
+                    <i class="fas fa-phone-alt mr-2"></i> Emergency: Call
+                </a>
+                <div class="dropdown dropdown-end lg:hidden">
+                    <div tabindex="0" role="button" class="btn btn-ghost">
+                       <img src="logo.png" alt="Logo" class="h-5 w-5" />
+
+                    </div>
+                    <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#doctors">Doctors</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#appointment">Appointment</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d0f5aa6d-c7ad-401c-b9b6-44d4788e5783.png" alt="Modern hospital facade with glass walls, green spaces, and medical staff walking through main entrance during golden hour" 
+                 class="w-full h-full object-cover brightness-50">
+        </div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 md:py-40 text-center">
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 animate-fade-in-up">
+                Your Health Is Our <span class="text-accent">Priority</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-200 max-w-3xl mx-auto mb-10 animate-fade-in-up delay-100">
+                Providing compassionate, personalized healthcare with state-of-the-art technology and expert medical professionals.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4 animate-fade-in-up delay-200">
+                <a href="#appointment" class="btn btn-primary btn-lg rounded-full px-8">
+                    <i class="fas fa-calendar-check mr-2"></i> Book Appointment
+                </a>
+                <a href="#services" class="btn btn-outline btn-lg rounded-full px-8 text-white border-white hover:bg-white hover:text-primary">
+                    <i class="fas fa-stethoscope mr-2"></i> Our Services
+                </a>
+            </div>
+        </div>
+        
+        <!-- Stats Cards -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mb-16">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="card bg-white shadow-xl animate-fade-in-up delay-300">
+                    <div class="card-body items-center text-center">
+                        <div class="stat-value text-primary" id="yearsCounter">0</div>
+                        <div class="stat-desc text-gray-500">Years of Excellence</div>
+                    </div>
+                </div>
+                <div class="card bg-white shadow-xl animate-fade-in-up delay-400">
+                    <div class="card-body items-center text-center">
+                        <div class="stat-value text-primary" id="doctorsCounter">0</div>
+                        <div class="stat-desc text-gray-500">Expert Doctors</div>
+                    </div>
+                </div>
+                <div class="card bg-white shadow-xl animate-fade-in-up delay-500">
+                    <div class="card-body items-center text-center">
+                        <div class="stat-value text-primary" id="patientsCounter">0</div>
+                        <div class="stat-desc text-gray-500">Happy Patients</div>
+                    </div>
+                </div>
+                <div class="card bg-white shadow-xl animate-fade-in-up delay-600">
+                    <div class="card-body items-center text-center">
+                        <div class="stat-value text-primary" id="departmentsCounter">0</div>
+                        <div class="stat-desc text-gray-500">Departments</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Medical <span class="text-primary">Services</span></h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Comprehensive healthcare services tailored to meet your individual needs with the highest standards of medical care.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="card bg-white shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <figure class="px-10 pt-10">
+                        <div class="w-20 h-20 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                            <i class="fas fa-heartbeat text-3xl"></i>
+                        </div>
+                    </figure>
+                    <div class="card-body items-center text-center">
+                        <h3 class="card-title text-xl text-gray-800">Cardiology</h3>
+                        <p class="text-gray-600">
+                            Advanced heart care with preventive diagnostics and state-of-the-art surgical interventions.
+                        </p>
+                        <div class="card-actions mt-4">
+                            <button onclick="openModal('cardiology')" class="btn btn-ghost text-primary">
+                                Learn More <i class="fas fa-arrow-right ml-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service Card 2 -->
+                <div class="card bg-white shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <figure class="px-10 pt-10">
+                        <div class="w-20 h-20 rounded-full bg-secondary/10 flex items-center justify-center text-secondary">
+                            <i class="fas fa-brain text-3xl"></i>
+                        </div>
+                    </figure>
+                    <div class="card-body items-center text-center">
+                        <h3 class="card-title text-xl text-gray-800">Neurology</h3>
+                        <p class="text-gray-600">
+                            Specialized treatment for brain and nervous system disorders with cutting-edge technology.
+                        </p>
+                        <div class="card-actions mt-4">
+                            <button onclick="openModal('neurology')" class="btn btn-ghost text-secondary">
+                                Learn More <i class="fas fa-arrow-right ml-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service Card 3 -->
+                <div class="card bg-white shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <figure class="px-10 pt-10">
+                        <div class="w-20 h-20 rounded-full bg-accent/10 flex items-center justify-center text-accent">
+                            <i class="fas fa-bone text-3xl"></i>
+                        </div>
+                    </figure>
+                    <div class="card-body items-center text-center">
+                        <h3 class="card-title text-xl text-gray-800">Orthopedics</h3>
+                        <p class="text-gray-600">
+                            Comprehensive bone and joint care including minimally invasive surgical techniques.
+                        </p>
+                        <div class="card-actions mt-4">
+                            <button onclick="openModal('orthopedics')" class="btn btn-ghost text-accent">
+                                Learn More <i class="fas fa-arrow-right ml-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service Card 4 -->
+                <div class="card bg-white shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <figure class="px-10 pt-10">
+                        <div class="w-20 h-20 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                            <i class="fas fa-baby text-3xl"></i>
+                        </div>
+                    </figure>
+                    <div class="card-body items-center text-center">
+                        <h3 class="card-title text-xl text-gray-800">Pediatrics</h3>
+                        <p class="text-gray-600">
+                            Child-friendly care from infancy through adolescence with specialized pediatric services.
+                        </p>
+                        <div class="card-actions mt-4">
+                            <button onclick="openModal('pediatrics')" class="btn btn-ghost text-primary">
+                                Learn More <i class="fas fa-arrow-right ml-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service Card 5 -->
+                <div class="card bg-white shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <figure class="px-10 pt-10">
+                        <div class="w-20 h-20 rounded-full bg-secondary/10 flex items-center justify-center text-secondary">
+                            <i class="fas fa-ambulance text-3xl"></i>
+                        </div>
+                    </figure>
+                    <div class="card-body items-center text-center">
+                        <h3 class="card-title text-xl text-gray-800">Emergency Care</h3>
+                        <p class="text-gray-600">
+                            24/7 emergency services with rapid assessment and life-saving interventions.
+                        </p>
+                        <div class="card-actions mt-4">
+                            <button onclick="openModal('emergency')" class="btn btn-ghost text-secondary">
+                                Learn More <i class="fas fa-arrow-right ml-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service Card 6 -->
+                <div class="card bg-white shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <figure class="px-10 pt-10">
+                        <div class="w-20 h-20 rounded-full bg-accent/10 flex items-center justify-center text-accent">
+                            <i class="fas fa-flask text-3xl"></i>
+                        </div>
+                    </figure>
+                    <div class="card-body items-center text-center">
+                        <h3 class="card-title text-xl text-gray-800">Laboratory</h3>
+                        <p class="text-gray-600">
+                            Advanced diagnostic testing with rapid results and comprehensive analysis.
+                        </p>
+                        <div class="card-actions mt-4">
+                            <button onclick="openModal('laboratory')" class="btn btn-ghost text-accent">
+                                Learn More <i class="fas fa-arrow-right ml-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section id="doctors" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Meet Our <span class="text-primary">Expert Doctors</span></h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Board-certified physicians dedicated to providing exceptional medical care with compassion and expertise.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Doctor 1 -->
+                <div class="card bg-base-100 shadow-xl">
+                    <figure class="px-5 pt-5">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/78c1758a-7ddb-45e4-ada0-113d048069f1.png" alt="Professional headshot of Dr. Sarah Johnson, an experienced female cardiologist with short brown hair, wearing a white coat and stethoscope, smiling warmly in a modern clinic setting" 
+                             class="rounded-xl h-64 w-full object-cover">
+                    </figure>
+                    <div class="card-body items-center text-center">
+                        <h3 class="card-title text-gray-800">Dr. Sarah Johnson</h3>
+                        <div class="badge badge-primary text-white">Cardiologist</div>
+                        <p class="text-gray-600 text-sm mt-2">
+                            15+ years experience in interventional cardiology and preventive heart care.
+                        </p>
+                        <div class="card-actions mt-4 flex gap-2">
+                            <button onclick="bookWithDoctor('Dr. Sarah Johnson')" class="btn btn-primary btn-sm">
+                                <i class="fas fa-calendar mr-1"></i> Book
+                            </button>
+                            <button onclick="viewDoctorProfile('Dr. Sarah Johnson')" class="btn btn-ghost btn-sm">
+                                <i class="fas fa-user-md mr-1"></i> Profile
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Doctor 2 -->
+                <div class="card bg-base-100 shadow-xl">
+                    <figure class="px-5 pt-5">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c411b4f5-e3f7-4240-9c67-87eac00ddddb.png" alt="Professional headshot of Dr. Michael Chen, an Asian male neurologist in his 40s with glasses wearing a white coat, standing confidently with arms crossed in hospital corridor" 
+                             class="rounded-xl h-64 w-full object-cover">
+                    </figure>
+                    <div class="card-body items-center text-center">
+                        <h3 class="card-title text-gray-800">Dr. Michael Chen</h3>
+                        <div class="badge badge-secondary text-white">Neurologist</div>
+                        <p class="text-gray-600 text-sm mt-2">
+                            Specialist in stroke treatment and neurological disorders with research background.
+                        </p>
+                        <div class="card-actions mt-4 flex gap-2">
+                            <button onclick="bookWithDoctor('Dr. Michael Chen')" class="btn btn-primary btn-sm">
+                                <i class="fas fa-calendar mr-1"></i> Book
+                            </button>
+                            <button onclick="viewDoctorProfile('Dr. Michael Chen')" class="btn btn-ghost btn-sm">
+                                <i class="fas fa-user-md mr-1"></i> Profile
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Doctor 3 -->
+                <div class="card bg-base-100 shadow-xl">
+                    <figure class="px-5 pt-5">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5a9a40fe-ae93-43e6-900f-2c634039be27.png" alt="Professional portrait of Dr. Emily Rodriguez, a Hispanic female pediatrician with wavy dark hair, wearing colorful scrubs with cartoon characters, holding a teddy bear in a children's clinic" 
+                             class="rounded-xl h-64 w-full object-cover">
+                    </figure>
+                    <div class="card-body items-center text-center">
+                        <h3 class="card-title text-gray-800">Dr. Emily Rodriguez</h3>
+                        <div class="badge badge-accent text-white">Pediatrician</div>
+                        <p class="text-gray-600 text-sm mt-2">
+                            Expert in child development with special training in pediatric emergency medicine.
+                        </p>
+                        <div class="card-actions mt-4 flex gap-2">
+                            <button onclick="bookWithDoctor('Dr. Emily Rodriguez')" class="btn btn-primary btn-sm">
+                                <i class="fas fa-calendar mr-1"></i> Book
+                            </button>
+                            <button onclick="viewDoctorProfile('Dr. Emily Rodriguez')" class="btn btn-ghost btn-sm">
+                                <i class="fas fa-user-md mr-1"></i> Profile
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Doctor 4 -->
+                <div class="card bg-base-100 shadow-xl">
+                    <figure class="px-5 pt-5">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/6ab8934c-8384-4072-9f15-683c1afbdd25.png" alt="Professional image of Dr. James Wilson, a senior male orthopedic surgeon with gray hair, wearing scrubs and pointing to an X-ray in a modern examination room" 
+                             class="rounded-xl h-64 w-full object-cover">
+                    </figure>
+                    <div class="card-body items-center text-center">
+                        <h3 class="card-title text-gray-800">Dr. James Wilson</h3>
+                        <div class="badge badge-primary text-white">Orthopedic Surgeon</div>
+                        <p class="text-gray-600 text-sm mt-2">
+                            Renowned surgeon specializing in joint replacement and sports medicine.
+                        </p>
+                        <div class="card-actions mt-4 flex gap-2">
+                            <button onclick="bookWithDoctor('Dr. James Wilson')" class="btn btn-primary btn-sm">
+                                <i class="fas fa-calendar mr-1"></i> Book
+                            </button>
+                            <button onclick="viewDoctorProfile('Dr. James Wilson')" class="btn btn-ghost btn-sm">
+                                <i class="fas fa-user-md mr-1"></i> Profile
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#appointment" class="btn btn-primary btn-wide">
+                    <i class="fas fa-calendar-plus mr-2"></i> Book Appointment Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Section -->
+    <section id="appointment" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row gap-12">
+                <div class="lg:w-1/2 animate-fade-in-up">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">
+                        Book Your <span class="text-primary">Appointment</span>
+                    </h2>
+                    <p class="text-lg text-gray-600 mb-8">
+                        Schedule your visit with our expert medical professionals. We're here to provide you with the best healthcare experience.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="text-primary">
+                                <i class="fas fa-check-circle text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Easy Online Booking</h4>
+                                <p class="text-gray-600">Book your appointment anytime, anywhere with our simple online system</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="text-primary">
+                                <i class="fas fa-check-circle text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Flexible Scheduling</h4>
+                                <p class="text-gray-600">Choose from morning, afternoon, or evening appointments to fit your schedule</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="text-primary">
+                                <i class="fas fa-check-circle text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Instant Confirmation</h4>
+                                <p class="text-gray-600">Receive confirmation via SMS and email immediately after booking</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="text-primary">
+                                <i class="fas fa-check-circle text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Reminder Alerts</h4>
+                                <p class="text-gray-600">Get friendly reminders before your scheduled appointment</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="lg:w-1/2 animate-fade-in-up delay-100">
+                    <div class="card bg-white shadow-xl">
+                        <div class="card-body">
+                            <h3 class="card-title text-xl text-gray-800 mb-6">Appointment Request</h3>
+                            <form id="appointmentForm" class="space-y-4">
+                                <div class="form-control">
+                                    <label class="label" for="fullName">
+                                        <span class="label-text text-gray-700">Full Name*</span>
+                                    </label>
+                                    <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" 
+                                           class="input input-bordered w-full focus:ring-2 focus:ring-primary">
+                                </div>
+                                
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                    <div class="form-control">
+                                        <label class="label" for="email">
+                                            <span class="label-text text-gray-700">Email*</span>
+                                        </label>
+                                        <input type="email" id="email" name="email" placeholder="Enter your email" 
+                                               class="input input-bordered w-full focus:ring-2 focus:ring-primary">
+                                    </div>
+                                    
+                                    <div class="form-control">
+                                        <label class="label" for="phone">
+                                            <span class="label-text text-gray-700">Phone*</span>
+                                        </label>
+                                        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" 
+                                               class="input input-bordered w-full focus:ring-2 focus:ring-primary">
+                                    </div>
+                                </div>
+                                
+                                <div class="form-control">
+                                    <label class="label" for="department">
+                                        <span class="label-text text-gray-700">Department*</span>
+                                    </label>
+                                    <select id="department" name="department" 
+                                            class="select select-bordered w-full focus:ring-2 focus:ring-primary">
+                                        <option disabled selected>Select department</option>
+                                        <option>Cardiology</option>
+                                        <option>Neurology</option>
+                                        <option>Orthopedics</option>
+                                        <option>Pediatrics</option>
+                                        <option>General Medicine</option>
+                                        <option>Dermatology</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-control">
+                                    <label class="label" for="doctor">
+                                        <span class="label-text text-gray-700">Preferred Doctor (Optional)</span>
+                                    </label>
+                                    <select id="doctor" name="doctor" 
+                                            class="select select-bordered w-full focus:ring-2 focus:ring-primary">
+                                        <option disabled selected>Any available doctor</option>
+                                        <option>Dr. Sarah Johnson</option>
+                                        <option>Dr. Michael Chen</option>
+                                        <option>Dr. Emily Rodriguez</option>
+                                        <option>Dr. James Wilson</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                    <div class="form-control">
+                                        <label class="label" for="date">
+                                            <span class="label-text text-gray-700">Preferred Date*</span>
+                                        </label>
+                                        <input type="date" id="date" name="date" min="" 
+                                               class="input input-bordered w-full focus:ring-2 focus:ring-primary">
+                                    </div>
+                                    
+                                    <div class="form-control">
+                                        <label class="label" for="time">
+                                            <span class="label-text text-gray-700">Preferred Time*</span>
+                                        </label>
+                                        <select id="time" name="time" 
+                                                class="select select-bordered w-full focus:ring-2 focus:ring-primary">
+                                            <option disabled selected>Select time</option>
+                                            <option>9:00 AM - 10:00 AM</option>
+                                            <option>10:00 AM - 11:00 AM</option>
+                                            <option>11:00 AM - 12:00 PM</option>
+                                            <option>2:00 PM - 3:00 PM</option>
+                                            <option>3:00 PM - 4:00 PM</option>
+                                            <option>4:00 PM - 5:00 PM</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-control">
+                                    <label class="label" for="message">
+                                        <span class="label-text text-gray-700">Additional Information</span>
+                                    </label>
+                                    <textarea id="message" name="message" rows="3" 
+                                              placeholder="Please describe your symptoms or reason for visit" 
+                                              class="textarea textarea-bordered w-full focus:ring-2 focus:ring-primary"></textarea>
+                                </div>
+                                
+                                <div class="form-control mt-6">
+                                    <button type="submit" id="submitBtn" class="btn btn-primary">
+                                        <span id="btnText">Request Appointment</span>
+                                        <span id="btnLoading" class="hidden">
+                                            <span class="loading loading-spinner"></span> Processing...
+                                        </span>
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-16 bg-primary text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Patient <span class="text-accent">Testimonials</span></h2>
+                <p class="text-lg max-w-2xl mx-auto opacity-90">
+                    Hear what our patients have to say about their experience at HealthPoint
+                </p>
+            </div>
+            
+            <div class="carousel w-full">
+                <!-- Testimonial 1 -->
+                <div id="testimonial1" class="carousel-item w-full">
+                    <div class="flex flex-col items-center text-center max-w-3xl mx-auto">
+                        <div class="avatar mb-6">
+                            <div class="w-24 rounded-full ring ring-accent ring-offset-base-100 ring-offset-2">
+                                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9dc15c20-3cf6-49bc-a330-ffeb345386aa.png" alt="Portrait of John Anderson, a middle-aged male patient with short gray hair and glasses, smiling warmly in casual attire" />
+                            </div>
+                        </div>
+                        <p class="text-lg italic mb-6 opacity-90">
+                            "The care I received at HealthPoint was exceptional. Dr. Johnson took the time to explain my condition and treatment options clearly. The staff was attentive and the facilities are world-class."
+                        </p>
+                        <div>
+                            <h4 class="font-bold text-xl">John Anderson</h4>
+                            <p class="opacity-80">Cardiac Patient</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flex justify-center gap-4 mt-8">
+                <a href="#testimonial1" class="btn btn-xs btn-accent">1</a>
+                <a href="#testimonial2" class="btn btn-xs">2</a>
+                <a href="#testimonial3" class="btn btn-xs">3</a>
+            </div>
+        </div>
+    </section>
+
+   <section id="contact" class="bg-gray-50 py-10">
+        <div class="container mx-auto text-center">
+            <h2 class="text-3xl font-bold">Contact Us</h2>
+            <form class="mt-6">
+                <input type="text" placeholder="Your Name" class="p-2 border rounded w-1/2 mb-4">
+                <input type="email" placeholder="Your Email" class="p-2 border rounded w-1/2 mb-4">
+                <textarea placeholder="Your Message" class="p-2 border rounded w-1/2 mb-4" rows="4"></textarea>
+               <br>
+                <button type="submit" class="bg-blue-600 text-white p-2 rounded w-1/2 mb-4">Send Message</button>
+            </form>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-blue-600 text-white text-center p-4">
+        <p>&copy; 2023 My Company. All rights reserved.</p>
+    </footer>
